@@ -1,6 +1,6 @@
 # Eye Strain Monitor
 
-Webcam blink counter using Python and OpenCV.
+A real-time computer vision application powered by OpenCV that combines face and eye detection to estimate blinks and track blink rate, with video processed entirely on your device.
 
 ## Run
 
