@@ -1,6 +1,6 @@
 # Eye Strain Monitor
 
-A real-time computer vision application powered by OpenCV that combines face and eye detection to estimate blinks and track blink rate, with video processed entirely on your device.
+A real-time computer vision application powered by OpenCV that combines face and eye detection to estimate blinks and track blink rate to monitor eye strain in real time, with video processed entirely on device through iPhone Continuity Camera for accessibility.
 
 ## Run
 
